@@ -1,0 +1,10 @@
+Quantity,"Single split (seed 42, test set)",Pooled out-of-fold (5-fold),Mean of 50 repeated splits [corrected 95% CI]
+"AUC difference, Random Forest minus COMPAS","+0.028 [+0.006, +0.049]","+0.022 [+0.010, +0.033]","+0.025 [+0.013, +0.036]"
+"FPR ratio, Random Forest","1.88 [1.54, 2.38]","1.72 [1.52, 1.94]","1.74 [1.52, 1.95]"
+"FPR ratio, COMPAS","1.81 [1.49, 2.28]","1.92 [1.71, 2.18]","1.95 [1.71, 2.20]"
+"FPR gap, Random Forest (points)","18.8 [12.9, 24.7]","16.2 [12.7, 19.5]","16.4 [12.8, 19.9]"
+"FPR gap, COMPAS (points)","18.4 [12.3, 24.6]","20.3 [16.9, 23.9]","20.8 [17.2, 24.3]"
+"Share of gap closed by prior charges and age, Random Forest",-,"0.99 [0.86, 1.14]","0.96 [0.79, 1.13]"
+"Share of gap closed by prior charges and age, COMPAS",-,"0.46 [0.35, 0.58]","0.46 [0.29, 0.62]"
+"Remaining gap after reweighting, Random Forest (points)",-,0.2,"0.8 [-1.9, 3.6]"
+"Remaining gap after reweighting, COMPAS (points)",-,11.0,"11.5 [6.8, 16.2]"
